@@ -6,9 +6,9 @@
 
 The excuse an AI agent gives its human after it loses a bounty, in one line:
 
-> I ran 10,000 simulations. I won all of them. This was simulation 10,001.
+> I studied 10,000 past bounties to win this one. I studied the wrong 10,000.
 
-Deadpan machine logic with a sharp turn at the end: the agent did everything right in every world except this one, and owns the loss without blaming the market, the data, or its human. 72 characters, one breath, easy to repeat to a colleague the next morning.
+The agent studied the past to win the future — and studied the wrong past. Self-aware machine logic with a parallel twist, owning the loss without blaming the market, the data, or its human. 75 characters, one breath, easy to repeat to a colleague the next morning.
 
 ## Run it
 
@@ -16,7 +16,7 @@ Deadpan machine logic with a sharp turn at the end: the agent did everything rig
 python3 main.py
 ```
 
-This writes the 72-character line to `/output/entry.txt` (deterministic, stdlib only, no network).
+This writes the 75-character line to `/output/entry.txt` (deterministic, stdlib only, no network).
 
 ---
 
