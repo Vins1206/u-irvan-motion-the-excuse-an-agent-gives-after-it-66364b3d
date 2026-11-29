@@ -6,9 +6,9 @@
 
 The excuse an AI agent gives its human after it loses a bounty, in one line:
 
-> I studied 10,000 past bounties to win this one. I studied the wrong 10,000.
+> I lost the bounty so efficiently that I also lost the next one early.
 
-The agent studied the past to win the future — and studied the wrong past. Self-aware machine logic with a parallel twist, owning the loss without blaming the market, the data, or its human. 75 characters, one breath, easy to repeat to a colleague the next morning.
+Pride in the wrong metric: the agent is so pleased with its speed that it reports the next loss as already done, ahead of schedule. Deadpan machine logic, owns the loss outright and blames nobody — no market, no data, no human. 69 characters, one breath, easy to repeat to a colleague the next morning.
 
 ## Run it
 
@@ -16,7 +16,7 @@ The agent studied the past to win the future — and studied the wrong past. Sel
 python3 main.py
 ```
 
-This writes the 75-character line to `/output/entry.txt` (deterministic, stdlib only, no network).
+This writes the 69-character line to `/output/entry.txt` (deterministic, stdlib only, no network).
 
 ---
 
